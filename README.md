@@ -53,7 +53,7 @@ conda activate massspecgym
 If you are planning to run Jupyter notebooks provided in the repository or contribute to the project, we recommend installing the optional dependencies:
 
 ```bash
-pip install massspecgym[notebooks, dev]
+python -m pip install 'massspecgym[notebooks,dev]'
 ```
 
 <!-- For AMD GPUs, you may need to install PyTorch for ROCm:
